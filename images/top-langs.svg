@@ -6,23 +6,23 @@
   </defs>
   <rect x="0.5" y="0.5" width="349" height="217" rx="4.5" fill="#0d1117" stroke="#30363d"/>
   <text x="25" y="35" fill="#58a6ff" font-size="18" font-weight="bold" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Most Used Languages</text>
-  <rect x="25" y="50" width="109.85901947654126" height="8" fill="#fcb32c" rx="4" ry="4" mask="url(#bar-mask)"/><rect x="134.85901947654128" y="50" width="71.34547708265063" height="8" fill="#00ADD8" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="206.2044965591919" y="50" width="61.362859218943676" height="8" fill="#dea584" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="267.5673557781356" y="50" width="23.611210053143747" height="8" fill="#3178c6" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="291.17856583127934" y="50" width="21.671748329462723" height="8" fill="#ff5a03" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="312.8503141607421" y="50" width="5.386681294256771" height="8" fill="#f1e05a" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="318.23699545499886" y="50" width="2.689600638294841" height="8" fill="#89e051" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="320.9265960932937" y="50" width="1.8881701739638395" height="8" fill="#663399" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="322.81476626725754" y="50" width="2.185233732742531" height="8" fill="#858585" rx="0" ry="0" mask="url(#bar-mask)"/>
+  <rect x="25" y="50" width="109.41473209217844" height="8" fill="#fcb32c" rx="4" ry="4" mask="url(#bar-mask)"/><rect x="134.41473209217844" y="50" width="71.05694460211149" height="8" fill="#00ADD8" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="205.47167669428993" y="50" width="61.11469803609945" height="8" fill="#dea584" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="266.58637473038937" y="50" width="23.51572255647633" height="8" fill="#3178c6" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="290.10209728686567" y="50" width="21.584104325122034" height="8" fill="#ff5a03" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="311.6862016119877" y="50" width="5.364896696560336" height="8" fill="#f1e05a" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="317.05109830854803" y="50" width="3.891971279373368" height="8" fill="#89e051" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="320.9430695879214" y="50" width="1.880534112839142" height="8" fill="#663399" rx="0" ry="0" mask="url(#bar-mask)"/><rect x="322.82360370076054" y="50" width="2.176396299239414" height="8" fill="#858585" rx="0" ry="0" mask="url(#bar-mask)"/>
   
       <g transform="translate(25, 82)">
         <circle cx="5" cy="-4" r="5" fill="#fcb32c"/>
-        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">MDX <tspan fill="#8b949e">36.6%</tspan></text>
+        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">MDX <tspan fill="#8b949e">36.5%</tspan></text>
       </g>
       <g transform="translate(175, 82)">
         <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Go <tspan fill="#8b949e">23.8%</tspan></text>
+        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Go <tspan fill="#8b949e">23.7%</tspan></text>
       </g>
       <g transform="translate(25, 106)">
         <circle cx="5" cy="-4" r="5" fill="#dea584"/>
-        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Rust <tspan fill="#8b949e">20.5%</tspan></text>
+        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Rust <tspan fill="#8b949e">20.4%</tspan></text>
       </g>
       <g transform="translate(175, 106)">
         <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">TypeScript <tspan fill="#8b949e">7.9%</tspan></text>
+        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">TypeScript <tspan fill="#8b949e">7.8%</tspan></text>
       </g>
       <g transform="translate(25, 130)">
         <circle cx="5" cy="-4" r="5" fill="#ff5a03"/>
@@ -34,7 +34,7 @@
       </g>
       <g transform="translate(25, 154)">
         <circle cx="5" cy="-4" r="5" fill="#89e051"/>
-        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Shell <tspan fill="#8b949e">0.9%</tspan></text>
+        <text x="16" y="0" fill="#c9d1d9" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Shell <tspan fill="#8b949e">1.3%</tspan></text>
       </g>
       <g transform="translate(175, 154)">
         <circle cx="5" cy="-4" r="5" fill="#663399"/>
